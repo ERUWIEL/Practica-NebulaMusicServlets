@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nébula music - Iniciar sesión</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <header>
+            <img src="imgs/nebula-03.svg" alt="Nébula logo" height="80">
+            <h1>Iniciar sesión</h1>
+        </header>
+
+        <main>
+            <section>
+
+                <form name="form_iniciar_sesion" action="/autenticacion" method="post" enctype="application/x-www-form-urlencoded">
+                    <section>
+                        <span>Utiliza tus credenciales para iniciar sesión</span>
+                    </section>
+
+                    <section name="email">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required minlength="10" maxlength="100" autocomplete="email">
+                    </section>
+
+                    <section name="password">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" required minlength="8" maxlength="100" autocomplete="off">
+                    </section>
+
+                    <section name="options">
+                        <p>Aun no cuentas con una cuenta? <a href="./registro.html">Regístrate aquí</a></p>
+                        <button type="submit">Iniciar sesión</button>
+                        <button type="reset">Limpiar formulario</button>
+                    </section>
+
+                </form>
+
+            </section>
+        </main>
+
+        <footer>
+            <div>
+                Síguenos en nuestras redes.
+                <div>
+                    <a href="www.instagram.com" target="_blank">Instagram</a>
+                    <a href="www.facebook.com" target="_blank">Facebook</a>
+                    <a href="www.tiktok.com" target="_blank">Tiktok</a>
+                </div>
+            </div>
+
+            Copyright Nébula 2025. 
+        </footer>
+
+    </body>
+</html>
